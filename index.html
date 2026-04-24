@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darul Quran Global Institute | Learn Quran Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #013220; /* Dark Forest Green */
+            --accent-color: #D4AF37;  /* Metallic Gold */
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            background: var(--primary-color);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .logo {
+            color: var(--accent-color);
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(rgba(1, 50, 32, 0.8), rgba(1, 50, 32, 0.8)), 
+                        url('https://images.unsplash.com/photo-1584281723358-466f2bf1f3d0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+        }
+
+        .btn-gold {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .btn-gold:hover {
+            background-color: white;
+            transform: scale(1.05);
+        }
+
+        /* --- Features Section --- */
+        .section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 80px;
+            height: 3px;
+            background: var(--accent-color);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            padding: 30px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        /* --- Form Section --- */
+        .contact-container {
+            background: #f9f9f9;
+            padding: 60px 20px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary-color);
+            color: var(--accent-color);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #025336;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">DQGI</a>
+        <a href="#register" class="btn-gold" style="padding: 8px 20px; font-size: 0.9rem;">ভর্তি হোন</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Darul Quran Global Institute</h1>
+        <p>স্লোগান: Learn Quran Online from Home</p>
+        <p style="font-weight: 300;">শুরু থেকে শুদ্ধভাবে কুরআন শিখুন আমাদের বিশেষজ্ঞ শিক্ষকদের তত্ত্বাবধানে। "জিরো থেকে হিরো" প্রোগ্রাম নিয়ে আমরা আছি আপনার পাশে।</p>
+        <a href="#register" class="btn-gold">ফ্রি ট্রায়াল ক্লাস বুক করুন</a>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">আমাদের বৈশিষ্ট্যসমূহ</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-mosque"></i>
+                <h3>সহজ পাঠদান</h3>
+                <p>যেকোনো বয়সীদের জন্য বিশেষ পদ্ধতিতে কুরআন শিক্ষার ব্যবস্থা।</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-video"></i>
+                <h3>লাইভ ক্লাস</h3>
+                <p>বিশ্বের যেকোনো প্রান্ত থেকে সরাসরি জুম বা গুগল মিটে যুক্ত হওয়ার সুবিধা।</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-certificate"></i>
+                <h3>জিরো থেকে হিরো</h3>
+                <p>একেবারে শুরু থেকে তাজবিদসহ কুরআন শিক্ষার পূর্ণাঙ্গ কোর্স।</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="register">
+        <h2 class="section-title">ভর্তির আবেদন করুন</h2>
+        <div class="contact-container">
+            <form name="admission" method="POST" data-netlify="true">
+                <div class="form-group">
+                    <label>আপনার নাম</label>
+                    <input type="text" name="name" placeholder="যেমন: আব্দুল্লাহ" required>
+                </div>
+                <div class="form-group">
+                    <label>হোয়াটসঅ্যাপ/মোবাইল নম্বর</label>
+                    <input type="tel" name="phone" placeholder="+880 1XXX XXXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>কোন কোর্সটি করতে চান?</label>
+                    <select name="course">
+                        <option value="zero-to-hero">জিরো থেকে হিরো (শুরু থেকে)</option>
+                        <option value="tajweed">তাজবিদ কোর্স</option>
+                        <option value="hifz">হিফজুল কুরআন</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">আবেদন জমা দিন</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Darul Quran Global Institute (DQGI). All Rights Reserved.</p>
+        <p>Learn Quran Online from Home</p>
+    </footer>
+
+</body>
+</html>
